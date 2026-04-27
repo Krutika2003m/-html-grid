@@ -1,0 +1,407 @@
+.container {
+    display: grid;
+    gap: 15px;
+    background-color: rgb(226, 189, 202);
+    width: 630px;
+    height: 630px;
+}
+
+.griditem1 {
+    grid-column-start: 1;
+    grid-row-end: 2;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    background-color: rgb(224, 224, 120);
+    height: 200px;
+    width: 200px;
+
+}
+
+.griditem2 {
+    grid-column-start: 1;
+    grid-row-end: 2;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    background-color: rgb(233, 233, 80);
+    height: 200px;
+    width: 200px;
+
+}
+
+.griditem3 {
+    grid-column-start: 1;
+    grid-row-end: 2;
+    grid-column-start: 3;
+    grid-column-end: 4;
+    background-color: rgb(239, 239, 14);
+    height: 200px;
+    width: 200px;
+}
+
+.griditem4 {
+    grid-column-start: 2;
+    grid-row-end: 3;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    background-color: rgb(246, 190, 141);
+    height: 200px;
+    width: 200px;
+}
+
+.griditem5 {
+    grid-column-start: 2;
+    grid-row-end: 3;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    background-color: rgb(243, 174, 90);
+    height: 200px;
+    width: 200px;
+}
+
+.griditem6 {
+    grid-column-start: 2;
+    grid-row-end: 3;
+    grid-column-start: 3;
+    grid-column-end: 4;
+    background-color: rgb(225, 145, 16);
+    height: 200px;
+    width: 200px;
+}
+
+.griditem7 {
+    grid-column-start: 3;
+    grid-row-end: 4;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    background-color: rgb(193, 240, 151);
+    height: 200px;
+    width: 200px;
+}
+
+.griditem8 {
+    grid-column-start: 3;
+    grid-row-end: 4;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    background-color: rgb(129, 232, 55);
+    height: 200px;
+    width: 200px;
+}
+
+.griditem9 {
+    grid-column-start: 3;
+    grid-row-end: 4;
+    grid-column-start: 3;
+    grid-column-end: 4;
+    background-color: rgb(95, 222, 4);
+    height: 200px;
+    width: 200px;
+}
+
+.container2 {
+    display: grid;
+    height: 400px;
+    gap: 5px;
+
+    grid-template-areas: "head head head head"
+        " side main main main"
+        "foot foot foot foot";
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: auto 1fr auto;
+
+
+}
+
+.head {
+    border: 1px solid black;
+    grid-area: head;
+
+}
+
+.side {
+    border: 1px solid red;
+    grid-area: side;
+}
+
+.maincontent {
+    border: 1px solid green;
+    grid-area: main;
+}
+
+.foot {
+    border: 1px solid orange;
+    grid-area: foot;
+
+}
+
+.container3 {
+
+    display: grid;
+    height: 500px;
+    border: 2px solid black;
+    gap: 5px;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.gridelement {
+    border: 1px solid red;
+
+}
+
+.container4 {
+    display: grid;
+    height: 630px;
+    width: fit-content;
+    grid-template-columns: repeat(4, 200px);
+    grid-template-rows: repeat(4, 200px);
+    gap: 15px;
+    margin-left: 14rem;
+}
+
+.grapes {
+    grid-row: 1/2;
+    grid-column: 1/2;
+    height: 200px;
+    width: 200px;
+}
+
+.grapes img {
+    height: 200px;
+    width: 200px;
+}
+
+.strawberry {
+    grid-row: 1/2;
+    grid-column: 2/3;
+    height: 200px;
+    width: 200px;
+}
+
+.strawberry img {
+    height: 200px;
+    width: 200px;
+}
+
+.watermelon {
+    grid-row: 1/3;
+    grid-column: 3/5;
+    height: 400px;
+    width: 400px;
+}
+
+.watermelon img {
+    height: 415px;
+    width: 400px;
+}
+
+.oranges {
+    grid-row: 2/3;
+    grid-column: 1/3;
+    height: 200px;
+    width: 415px;
+}
+
+.oranges img {
+    height: 200px;
+    width: 415px;
+}
+
+.papaya {
+    grid-row: 3/4;
+    grid-column: 1/3;
+    height: 200px;
+    width: 415px;
+}
+
+.papaya img {
+    height: 200px;
+    width: 415px;
+}
+
+.pineapple {
+    grid-row: 3/4;
+    grid-column: 3/5;
+    height: 200px;
+    width: 415px;
+}
+
+.pineapple img {
+    height: 200px;
+    width: 400px;
+}
+
+.container5 {
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+    grid-template-rows: 200px 200px 50px;
+    height: 460px;
+    width: fit-content;
+    gap: 5px;
+    border: 1px solid black;
+    margin-left: 19rem;
+}
+
+.img1 {
+    grid-row: 1/2;
+    grid-column: 1/2;
+    height: 200px;
+    width: 200px;
+    position: relative;
+}
+
+.img1 span {
+    position: absolute;
+    color: white;
+    right: 80px;
+    top: 20px;
+    left: 20px;
+
+}
+
+.img1 img {
+    height: 200px;
+    width: 200px;
+}
+
+.img2 {
+    grid-row: 1/2;
+    grid-column: 2/4;
+    height: 200px;
+    width: 405px;
+    position: relative;
+}
+
+.img2 span {
+    position: absolute;
+    color: white;
+    right: 80px;
+    top: 20px;
+    left: 20px;
+
+}
+
+.img2 img {
+    height: 200px;
+    width: 405px;
+}
+
+.img3 {
+    grid-row: 2/3;
+    grid-column: 1/3;
+    height: 200px;
+    width: 405px;
+    position: relative;
+}
+
+.img3 span {
+    position: absolute;
+    color: white;
+    right: 80px;
+    top: 20px;
+    left: 20px;
+
+}
+
+.img3 img {
+    height: 200px;
+    width: 405px;
+}
+
+.img4 {
+    grid-row: 2/3;
+    grid-column: 3/4;
+    height: 200px;
+    width: 200px;
+    position: relative;
+}
+
+.img4 span {
+    position: absolute;
+    color: white;
+    right: 80px;
+    top: 20px;
+    left: 20px;
+
+}
+
+.img4 img {
+    height: 200px;
+    width: 200px;
+}
+
+.img5 {
+    grid-row: 3/4;
+    grid-column: 1/2;
+    height: 50px;
+    width: 200px;
+}
+
+.img5 img {
+    height: 50px;
+    width: 200px;
+}
+
+.img6 {
+    grid-row: 3/4;
+    grid-column: 2/3;
+    height: 50px;
+    width: 200px;
+}
+
+.img6 img {
+    height: 50px;
+    width: 200px;
+}
+
+.img7 {
+    grid-row: 3/4;
+    grid-column: 3/4;
+    height: 50px;
+    width: 200px;
+}
+
+.img7 img {
+    height: 50px;
+    width: 200px;
+}
+
+.container6 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #d4b200;
+}
+.gallery{
+    display: grid;
+    grid-template-areas: "wolf . tiger"
+                         "sea center bear"
+                         "dog . lion"       ;
+grid-template-columns: 200px 200px 200px;
+  grid-template-rows: 200px 200px 200px;
+  gap: 20px;
+}
+.item {
+  border-radius: 50%;
+  overflow: hidden;
+  border: 6px solid #e0c200;
+}
+.item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.wolf   { grid-area: wolf; }
+.tiger  { grid-area: tiger; }
+.lion   { grid-area: lion; }
+.dog    { grid-area: dog; }
+.bear   { grid-area: bear; }
+.sea    { grid-area: sea; }
+.center { 
+    grid-area: center; 
+    transform: scale(1.2);
+ }
+ .item:hover {
+  transform: scale(1.05);
+  transition: .3s;
+}
